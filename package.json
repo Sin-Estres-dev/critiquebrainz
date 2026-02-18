@@ -11,7 +11,7 @@
     "pre-dev": "webpack --mode development"
   },
   "dependencies": {
-    "bootstrap": "^3.4.1",
+    "bootstrap": "^5.0.0",
     "bootstrap-rating-input": "javiertoledo/bootstrap-rating-input#0a4ebb7d",
     "jquery": "3.5.1",
     "popper.js": "^1.14.1",
@@ -24,13 +24,13 @@
     "@babel/core": "^7.3.4",
     "@babel/preset-env": "^7.3.4",
     "babel-loader": "^8.0.5",
-    "css-loader": "^2.1.1",
-    "less": "^2.7.2",
+    "css-loader": "^7.1.4",
+    "less": "^4.5.1",
     "less-loader": "^4.1.0",
-    "mini-css-extract-plugin": "^0.5.0",
+    "mini-css-extract-plugin": "^2.10.0",
     "style-loader": "^0.23.1",
-    "webpack": "^4.29.6",
-    "webpack-cli": "^3.3.12",
+    "webpack": "^5.105.2",
+    "webpack-cli": "^6.0.1",
     "webpack-manifest-plugin": "^2.0.4"
   }
 }
